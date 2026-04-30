@@ -1,0 +1,70 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ContractClauseAnalysis",
+  "type": "object",
+  "required": ["clauses", "summary", "risk_level"],
+  "properties": {
+    "clauses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["clause_type", "text", "risk_category", "confidence"],
+        "properties": {
+          "clause_type": {
+            "type": "string",
+            "enum": [
+              "termination",
+              "indemnification",
+              "limitation_of_liability",
+              "confidentiality",
+              "ip_assignment",
+              "non_compete",
+              "governing_law",
+              "force_majeure",
+              "payment_terms",
+              "warranty",
+              "dispute_resolution",
+              "data_protection",
+              "assignment",
+              "amendment",
+              "severability"
+            ]
+          },
+          "text": {
+            "type": "string",
+            "maxLength": 500
+          },
+          "risk_category": {
+            "type": "string",
+            "enum": ["high", "medium", "low"]
+          },
+          "confidence": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "flags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "summary": {
+      "type": "string",
+      "maxLength": 200
+    },
+    "risk_level": {
+      "type": "string",
+      "enum": ["high", "medium", "low"]
+    },
+    "missing_clauses": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

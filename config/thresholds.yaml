@@ -1,0 +1,37 @@
+# Pass/fail thresholds for legal tech copilot
+# Latency is a HARD GATE -- any model failing P95 < 1500ms is eliminated
+
+latency:
+  hard_gate: true
+  p50_target_ms: 800
+  p95_target_ms: 1500
+  description: "1.5s = browser click to rendered result. Includes ~100ms network + ~100ms parse/render."
+
+quality:
+  precision_minimum: 0.85
+  recall_minimum: 0.80
+  hallucination_rate_maximum: 0.02
+  json_compliance_minimum: 0.95
+
+cost:
+  monthly_budget_usd: 5000
+  volume_assumption:
+    lawyers: 500
+    queries_per_lawyer_per_day: 15
+    working_days_per_month: 22
+    tokens_per_query_input: 2000
+    tokens_per_query_output: 500
+
+stakeholder_views:
+  - name: "General Counsel"
+    priority: ["precision", "hallucination_rate", "latency_p95"]
+    description: "Zero tolerance for false positives. Would rather miss a clause than hallucinate one."
+  - name: "Head of Product"
+    priority: ["latency_p50", "json_compliance", "cost_per_query"]
+    description: "User experience and unit economics."
+  - name: "ML Lead"
+    priority: ["recall", "quality_ceiling", "fine_tuning_potential"]
+    description: "Wants the best foundation for future improvement."
+  - name: "CFO"
+    priority: ["monthly_cost", "cost_per_query", "scaling_cost"]
+    description: "Total cost of ownership at scale."

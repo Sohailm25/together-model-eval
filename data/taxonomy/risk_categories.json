@@ -1,0 +1,109 @@
+{
+  "risk_taxonomy": [
+    {
+      "name": "Uncapped Liability",
+      "severity": "high",
+      "description": "Indemnification or liability provisions with no monetary cap, exposing the party to unlimited financial risk.",
+      "typical_clauses": ["indemnification", "limitation_of_liability"],
+      "red_flags": ["without limitation", "unlimited liability", "no cap shall apply"]
+    },
+    {
+      "name": "Broad IP Assignment",
+      "severity": "high",
+      "description": "Intellectual property transfer that extends beyond direct work product to include derivative works, customizations, or pre-existing IP.",
+      "typical_clauses": ["ip_assignment"],
+      "red_flags": ["all derivative works", "sole property of", "assigns all rights"]
+    },
+    {
+      "name": "Multi-Jurisdictional Conflict",
+      "severity": "high",
+      "description": "Governing law or dispute resolution provisions that reference different jurisdictions across the agreement or its exhibits.",
+      "typical_clauses": ["governing_law", "dispute_resolution"],
+      "red_flags": ["governed by [State A]", "Exhibit governed by [State B]", "conflicting forum selection"]
+    },
+    {
+      "name": "Missing Data Protection",
+      "severity": "high",
+      "description": "Agreement involves processing of personal or sensitive data but lacks data protection provisions, DPA, or GDPR/CCPA compliance language.",
+      "typical_clauses": ["data_protection"],
+      "red_flags": ["no mention of data processing", "no DPA referenced", "silent on PII handling"]
+    },
+    {
+      "name": "Perpetual Obligations",
+      "severity": "high",
+      "description": "Obligations that survive termination indefinitely without reasonable sunset provisions, particularly non-competes or confidentiality.",
+      "typical_clauses": ["non_compete", "confidentiality", "termination"],
+      "red_flags": ["in perpetuity", "survive indefinitely", "no expiration"]
+    },
+    {
+      "name": "Aggressive Non-Compete",
+      "severity": "high",
+      "description": "Non-compete clauses spanning multiple jurisdictions, exceeding 2 years, or lacking geographic or industry limitations.",
+      "typical_clauses": ["non_compete"],
+      "red_flags": ["worldwide", "any competing business", "exceeding 24 months", "multiple states"]
+    },
+    {
+      "name": "One-Sided Termination",
+      "severity": "medium",
+      "description": "Termination rights that significantly favor one party, such as termination for convenience by one side but only for cause by the other.",
+      "typical_clauses": ["termination"],
+      "red_flags": ["immediate termination", "sole discretion", "without cause (one-sided)"]
+    },
+    {
+      "name": "Auto-Renewal Trap",
+      "severity": "medium",
+      "description": "Automatic renewal with inadequate notice period or price escalation provisions, creating lock-in risk.",
+      "typical_clauses": ["termination", "payment_terms"],
+      "red_flags": ["automatically renew", "notice period less than 30 days", "price increase at renewal"]
+    },
+    {
+      "name": "Ambiguous Force Majeure",
+      "severity": "medium",
+      "description": "Force majeure provisions with vague triggering events, no duration limits, or broad pandemic/epidemic carveouts.",
+      "typical_clauses": ["force_majeure"],
+      "red_flags": ["including but not limited to", "pandemics", "no time limit on suspension"]
+    },
+    {
+      "name": "Asymmetric Liability",
+      "severity": "medium",
+      "description": "Liability caps that differ significantly between parties, or carve-outs that effectively remove the cap for one party.",
+      "typical_clauses": ["limitation_of_liability", "indemnification"],
+      "red_flags": ["except for", "carve-out for", "Provider cap lower than Customer cap"]
+    },
+    {
+      "name": "Vague Performance Standards",
+      "severity": "medium",
+      "description": "Warranty or SLA language using subjective terms without measurable thresholds.",
+      "typical_clauses": ["warranty"],
+      "red_flags": ["commercially reasonable efforts", "substantially", "best efforts"]
+    },
+    {
+      "name": "Unclear Assignment Rights",
+      "severity": "medium",
+      "description": "Silent or ambiguous provisions on whether the agreement can be assigned to a successor, acquirer, or affiliate.",
+      "typical_clauses": ["assignment"],
+      "red_flags": ["silent on assignment", "without consent", "to any affiliate"]
+    },
+    {
+      "name": "Standard Mutual Terms",
+      "severity": "low",
+      "description": "Balanced, mutual obligations with industry-standard language and reasonable caps.",
+      "typical_clauses": ["confidentiality", "termination", "governing_law"],
+      "red_flags": []
+    },
+    {
+      "name": "Well-Defined Payment Terms",
+      "severity": "low",
+      "description": "Clear payment schedules, invoicing procedures, and late payment consequences.",
+      "typical_clauses": ["payment_terms"],
+      "red_flags": []
+    },
+    {
+      "name": "Standard Severability",
+      "severity": "low",
+      "description": "Boilerplate severability clause ensuring the rest of the agreement survives if one provision is found unenforceable.",
+      "typical_clauses": ["severability"],
+      "red_flags": []
+    }
+  ]
+}

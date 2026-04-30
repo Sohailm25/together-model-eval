@@ -1,0 +1,262 @@
+{
+  "models": [
+    {
+      "name": "Qwen2.5 7B Instruct Turbo",
+      "model_id": "Qwen/Qwen2.5-7B-Instruct-Turbo",
+      "endpoint": "serverless",
+      "latency_gate": {
+        "passes_gate": true,
+        "p50_pass": true,
+        "p95_pass": true,
+        "p50_ms": 280.3,
+        "p95_ms": 470.8,
+        "p50_target_ms": 800,
+        "p95_target_ms": 1500,
+        "p50_headroom_ms": 519.7,
+        "p95_headroom_ms": 1029.2
+      },
+      "total_latency": {
+        "p50_ms": 4559.7,
+        "p95_ms": 8631.1
+      },
+      "quality": {
+        "precision": 0.859,
+        "recall": 0.9514,
+        "hallucination_rate": 0.141,
+        "json_compliance": 1.0
+      },
+      "cost": {
+        "daily_queries": 7500,
+        "monthly_queries": 165000,
+        "per_query_cost_usd": 0.00075,
+        "daily_cost_usd": 5.62,
+        "monthly_cost_usd": 123.75,
+        "baseline_annual_usd": 1485.0,
+        "projected_annual_usd": 1553.06,
+        "growth_rate": 0.1,
+        "month_1_usd": 123.75,
+        "month_12_usd": 135.09
+      },
+      "aggregate_score": 72.0
+    },
+    {
+      "name": "Qwen3-Coder-Next-FP8",
+      "model_id": "Qwen/Qwen3-Coder-Next-FP8",
+      "endpoint": "serverless",
+      "latency_gate": {
+        "passes_gate": true,
+        "p50_pass": true,
+        "p95_pass": true,
+        "p50_ms": 788.2,
+        "p95_ms": 1168.3,
+        "p50_target_ms": 800,
+        "p95_target_ms": 1500,
+        "p50_headroom_ms": 11.8,
+        "p95_headroom_ms": 331.7
+      },
+      "total_latency": {
+        "p50_ms": 4925.2,
+        "p95_ms": 6926.0
+      },
+      "quality": {
+        "precision": 0.895,
+        "recall": 1.0333,
+        "hallucination_rate": 0.105,
+        "json_compliance": 1.0
+      },
+      "cost": {
+        "daily_queries": 7500,
+        "monthly_queries": 165000,
+        "per_query_cost_usd": 0.0016,
+        "daily_cost_usd": 12.0,
+        "monthly_cost_usd": 264.0,
+        "baseline_annual_usd": 3168.0,
+        "projected_annual_usd": 3313.2,
+        "growth_rate": 0.1,
+        "month_1_usd": 264.0,
+        "month_12_usd": 288.2
+      },
+      "aggregate_score": 68.6
+    },
+    {
+      "name": "DeepSeek-V3.1",
+      "model_id": "deepseek-ai/DeepSeek-V3.1",
+      "endpoint": "serverless",
+      "latency_gate": {
+        "passes_gate": true,
+        "p50_pass": true,
+        "p95_pass": true,
+        "p50_ms": 424.2,
+        "p95_ms": 932.8,
+        "p50_target_ms": 800,
+        "p95_target_ms": 1500,
+        "p50_headroom_ms": 375.8,
+        "p95_headroom_ms": 567.2
+      },
+      "total_latency": {
+        "p50_ms": 8185.1,
+        "p95_ms": 13300.4
+      },
+      "quality": {
+        "precision": 0.9857,
+        "recall": 1.101,
+        "hallucination_rate": 0.0143,
+        "json_compliance": 1.0
+      },
+      "cost": {
+        "daily_queries": 7500,
+        "monthly_queries": 165000,
+        "per_query_cost_usd": 0.00205,
+        "daily_cost_usd": 15.38,
+        "monthly_cost_usd": 338.25,
+        "baseline_annual_usd": 4059.0,
+        "projected_annual_usd": 4245.05,
+        "growth_rate": 0.1,
+        "month_1_usd": 338.25,
+        "month_12_usd": 369.26
+      },
+      "aggregate_score": 89.7
+    },
+    {
+      "name": "RNJ-1 Instruct",
+      "model_id": "essentialai/rnj-1-instruct",
+      "endpoint": "serverless",
+      "latency_gate": {
+        "passes_gate": true,
+        "p50_pass": true,
+        "p95_pass": true,
+        "p50_ms": 336.2,
+        "p95_ms": 540.2,
+        "p50_target_ms": 800,
+        "p95_target_ms": 1500,
+        "p50_headroom_ms": 463.8,
+        "p95_headroom_ms": 959.8
+      },
+      "total_latency": {
+        "p50_ms": 42668.9,
+        "p95_ms": 83894.4
+      },
+      "quality": {
+        "precision": 0.9157,
+        "recall": 0.9933,
+        "hallucination_rate": 0.0843,
+        "json_compliance": 1.0
+      },
+      "cost": {
+        "daily_queries": 7500,
+        "monthly_queries": 165000,
+        "per_query_cost_usd": 0.000375,
+        "daily_cost_usd": 2.81,
+        "monthly_cost_usd": 61.88,
+        "baseline_annual_usd": 742.56,
+        "projected_annual_usd": 776.6,
+        "growth_rate": 0.1,
+        "month_1_usd": 61.88,
+        "month_12_usd": 67.55
+      },
+      "aggregate_score": 74.0
+    },
+    {
+      "name": "Llama 3.3 70B Instruct Turbo",
+      "model_id": "meta-llama/Llama-3.3-70B-Instruct-Turbo",
+      "endpoint": "serverless",
+      "latency_gate": {
+        "passes_gate": false,
+        "p50_pass": false,
+        "p95_pass": false,
+        "p50_ms": 1018.3,
+        "p95_ms": 4696.8,
+        "p50_target_ms": 800,
+        "p95_target_ms": 1500,
+        "p50_headroom_ms": -218.3,
+        "p95_headroom_ms": -3196.8
+      },
+      "total_latency": {
+        "p50_ms": 52746.2,
+        "p95_ms": 88911.7
+      },
+      "quality": {
+        "precision": 0.9657,
+        "recall": 1.0467,
+        "hallucination_rate": 0.0343,
+        "json_compliance": 1.0
+      },
+      "cost": {
+        "daily_queries": 7500,
+        "monthly_queries": 165000,
+        "per_query_cost_usd": 0.0022,
+        "daily_cost_usd": 16.5,
+        "monthly_cost_usd": 363.0,
+        "baseline_annual_usd": 4356.0,
+        "projected_annual_usd": 4555.63,
+        "growth_rate": 0.1,
+        "month_1_usd": 363.0,
+        "month_12_usd": 396.27
+      },
+      "aggregate_score": null
+    }
+  ],
+  "stakeholder_views": [
+    {
+      "name": "General Counsel",
+      "description": "Zero tolerance for false positives. Would rather miss a clause than hallucinate one.",
+      "priority": [
+        "precision",
+        "hallucination_rate",
+        "latency_p95"
+      ],
+      "winner": "DeepSeek-V3.1",
+      "rationale": "Best performance on precision among eligible models."
+    },
+    {
+      "name": "Head of Product",
+      "description": "User experience and unit economics.",
+      "priority": [
+        "latency_p50",
+        "json_compliance",
+        "cost_per_query"
+      ],
+      "winner": "Qwen2.5 7B Instruct Turbo",
+      "rationale": "Best performance on latency_p50 among eligible models."
+    },
+    {
+      "name": "ML Lead",
+      "description": "Wants the best foundation for future improvement.",
+      "priority": [
+        "recall",
+        "quality_ceiling",
+        "fine_tuning_potential"
+      ],
+      "winner": "DeepSeek-V3.1",
+      "rationale": "Best performance on recall among eligible models."
+    },
+    {
+      "name": "CFO",
+      "description": "Total cost of ownership at scale.",
+      "priority": [
+        "monthly_cost",
+        "cost_per_query",
+        "scaling_cost"
+      ],
+      "winner": "RNJ-1 Instruct",
+      "rationale": "Best performance on monthly_cost among eligible models."
+    }
+  ],
+  "recommendation": {
+    "model": "DeepSeek-V3.1",
+    "endpoint": "serverless",
+    "rationale": "Passes latency gate (P95=932.8ms < 1500ms) with highest aggregate score (89.7). Monthly cost $338.25 is within budget.",
+    "configuration": {
+      "json_constrained_decoding": true,
+      "prefix_caching": true,
+      "streaming": true,
+      "temperature": 0.1
+    },
+    "next_steps": [
+      "Run 50-case pilot with real contract documents",
+      "Measure prefix cache hit rate on production prompt",
+      "Set up latency monitoring dashboard (P50, P95, P99)",
+      "Establish feedback pipeline for LoRA fine-tuning data collection"
+    ]
+  }
+}
